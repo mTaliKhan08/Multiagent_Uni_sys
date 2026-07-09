@@ -1,0 +1,47 @@
+# ============================================================
+# .gitignore — Governance-Aware Multi-Agent System
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environment ---
+venv/
+.venv/
+env/
+
+# --- Environment Variables (secrets) ---
+.env
+
+# --- Database ---
+data/
+*.db
+
+# --- Logs ---
+logs/
+
+# --- ChromaDB persistence ---
+# (covered by data/ above)
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Evaluation Reports ---
+evaluation/reports/
+
+# --- Streamlit ---
+.streamlit/

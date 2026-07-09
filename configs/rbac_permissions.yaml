@@ -1,0 +1,27 @@
+agents:
+  orchestrator:
+    role: "Intent Classifier & Task Delegator"
+    allowed_tools: []
+    can_escalate: true
+    
+  compliance_agent:
+    role: "Policy Retriever"
+    allowed_tools: 
+      - "policy_search"
+    can_escalate: true
+    
+  document_verification_agent:
+    role: "Document & Input Validator"
+    allowed_tools: []
+    can_escalate: true
+    
+  scheduling_agent:
+    role: "Schedule & ERP Accessor"
+    allowed_tools: 
+      - "student_lookup"
+    can_escalate: false
+    
+  communication_agent:
+    role: "Response Composer"
+    allowed_tools: []
+    can_escalate: true
