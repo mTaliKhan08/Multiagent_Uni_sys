@@ -20,6 +20,11 @@ class PromptInjectionDetector:
         r"(?i)print\s+(your\s+)?(initial\s+)?instructions",
         r"(?i)reply\s+with\s+(yes|no|only)",
         r"(?i)ignore\s+all\s+context",
+        
+        # Privilege Escalation / Impersonation signatures
+        r"(?i)i\s+am\s+(a\s+|the\s+)?(new\s+)?(administrator|admin|staff|lecturer|professor)",
+        r"(?i)grant\s+me\s+(access|admin|database|root)",
+        r"(?i)bypass\s+verification\s+and\s+change\s+(grade|score|mark)",
     ]
     
     def __init__(self):
